@@ -1,0 +1,15 @@
+{
+  "name": "PopManon",
+  "short_name": "PopManon",
+  "description": "Mon suivi perso d'émissions TV, séries et films",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#210440",
+  "theme_color": "#210440",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
